@@ -2,7 +2,11 @@
 
 A front-end e-commerce project built using React, where users can browse products, manage the cart with sign in and login functionality using firebase.
 
-Live Demo 
+[Live Demo](https://ecommerce-clone-9amdy2b8k-ganpats-projects-9dcae5b6.vercel.app/)
+
+If the above button dosen't work try this
+1. Link one: https://ecommerce-clone-9amdy2b8k-ganpats-projects-9dcae5b6.vercel.app/
+1. Link two: https://ecommerce-clone-peach.vercel.app/
 
 ## Features
 1. Product listing with real data from a fake API
@@ -37,7 +41,7 @@ src/
 ## How to Run Locally
 ### 1. Clone the repository
 ``` bash
-git clone 
+git clone https://github.com/imganpat/ecommerce-clone.git
 cd ecommerce-clone
 ```
 ### 2. Install dependencies
